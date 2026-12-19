@@ -1,0 +1,7 @@
+# Wavify
+
+> Layer curves, fine-tune their motion and export a lightweight SVG for a website, header or background.
+
+- [Open the app](https://wavify.kio.run/#app)
+- [Tiếng Việt](https://wavify.kio.run/vi/)
+- [5KBS](https://www.5kbs.com/en/app/wavify)

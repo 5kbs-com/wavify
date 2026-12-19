@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wavify.kio.run/sitemap.xml
